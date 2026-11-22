@@ -228,3 +228,112 @@ footer {
   color: #fff;
   font-weight: bold;
 }
+
+/* Photos ajoutées à la galerie seulement sur téléphone */
+.gallery-grid img.mobile-only {
+  display: none;
+}
+
+/* ===== Version téléphone ===== */
+@media (max-width: 768px) {
+  body {
+    padding: 0;
+    font-size: 15px;
+  }
+
+  .container {
+    padding: 20px 16px;
+    gap: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  header {
+    margin-bottom: 20px;
+  }
+
+  header h1 {
+    font-size: 1.9rem;
+    line-height: 1.15;
+  }
+
+  header p {
+    font-size: 0.95rem;
+    margin-top: 6px;
+  }
+
+  section,
+  .gallery-section,
+  .video-section {
+    margin-bottom: 24px;
+    margin-top: 0;
+  }
+
+  .section-title {
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  section p {
+    line-height: 1.45;
+  }
+
+  /* Compétences en étiquettes */
+  .skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-left: 0;
+  }
+
+  .skills li {
+    margin: 0;
+    font-size: 0.85rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 10px;
+    border-radius: 14px;
+  }
+
+  /* Cartes d'expérience plus compactes */
+  .project {
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+  }
+
+  .project h3 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+
+  .project p {
+    font-size: 0.9rem;
+    color: #ddd;
+  }
+
+  /* Galerie : 3 photos par ligne */
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  /* Les grandes photos passent dans la galerie */
+  .image-grid {
+    display: none;
+  }
+
+  .gallery-grid img.mobile-only {
+    display: block;
+  }
+
+  footer {
+    margin-top: 10px;
+  }
+}
+
+/* Liens lisibles sur fond sombre */
+section a {
+  color: #fff;
+}
