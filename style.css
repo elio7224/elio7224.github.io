@@ -413,3 +413,29 @@ a.tile:hover {
     font-size: 0.8rem;
   }
 }
+
+/* Miniature vidéo avec bouton lecture */
+.tile-thumb {
+  position: relative;
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+}
+
+.tile:hover .play-icon {
+  background: rgba(255, 0, 0, 0.85);
+}
